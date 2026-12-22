@@ -11,6 +11,16 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>יורם וידל | ייעוץ נומרולוגי אישי וזוגי</title>
   <meta name="description" content="ייעוץ נומרולוגי אישי וזוגי בגובה העיניים, להבנת דפוסים, חוזקות, צמתי חיים ומערכות יחסים. פגישות ברמת גן או בזום.">
+  <link rel="canonical" href="https://numerology.yoramvidal.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:url" content="https://numerology.yoramvidal.com/">
+  <meta property="og:title" content="יורם וידל | ייעוץ נומרולוגי אישי וזוגי">
+  <meta property="og:description" content="לראות את התמונה הרחבה דרך המספרים שלך. שיחת היכרות ללא עלות, פגישות ברמת גן או בזום.">
+  <meta property="og:image" content="https://numerology.yoramvidal.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -21,6 +31,8 @@
       --navy-mid:#22385C;
       --navy-soft:#2A4468;
       --gold:#E0B36C;
+      --gold-text:#E0B36C;
+      --note-txt:#9AA6BC;
       --gold-soft:#C9975A;
       --emerald:#5FA085;
       --emerald-soft:#7FB89D;
@@ -39,6 +51,8 @@
       --navy-mid:#F1E9DA;
       --navy-soft:#EADFC7;
       --gold:#B8863E;
+      --gold-text:#7A5216;
+      --note-txt:#5B6472;
       --gold-soft:#A5763A;
       --emerald:#3F7860;
       --emerald-soft:#5C9481;
@@ -69,7 +83,7 @@
     /* Nav */
     .site-nav{position:sticky;top:0;z-index:20;background:var(--nav-bg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
     .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 0;position:relative}
-    .brand{color:var(--gold);font-family:"Heebo",Arial,sans-serif;font-size:1.3rem;text-decoration:none;font-weight:700}
+    .brand{color:var(--gold-text);font-family:"Heebo",Arial,sans-serif;font-size:1.3rem;text-decoration:none;font-weight:700}
     .nav-links{display:flex;align-items:center;gap:22px;list-style:none;margin:0;padding:0}
     .nav-links a{color:var(--cream);text-decoration:none;font-size:.92rem}
     .nav-links a:hover{color:var(--gold)}
@@ -92,7 +106,7 @@
 
     /* Twinkling numbers ambient layer (stars in the night sky) - lives inside each section so it scrolls with content */
     .section-stars{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
-    .float-num{position:absolute;font-family:Georgia,serif;font-weight:700;animation:twinkle ease-in-out infinite}
+    .float-num{position:absolute;line-height:1;font-family:Georgia,serif;font-weight:700;animation:twinkle ease-in-out infinite}
     .float-num.gold{color:var(--gold)}
     .float-num.yellow{color:var(--star-yellow)}
     .float-num.blue{color:var(--star-blue)}
@@ -115,7 +129,7 @@
     .pulse{animation:pulseGlow 2.6s ease-in-out infinite}
 
     .eyebrow{display:block;font-weight:600;font-size:.9rem;letter-spacing:.04em;margin-bottom:10px}
-    .eyebrow.gold{color:var(--gold)}
+    .eyebrow.gold{color:var(--gold-text)}
     .section-head{max-width:680px;margin-bottom:32px;text-align:right}
     .section-head p{margin-top:14px}
     .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
@@ -150,15 +164,14 @@
     .about-copy p + p{margin-top:14px}
     .facts{display:grid;gap:10px}
     .fact{padding:18px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
-    .fact strong{display:block;color:var(--gold);margin-bottom:3px;font-family:Georgia,serif}
+    .fact strong{display:block;color:var(--gold-text);margin-bottom:3px;font-family:Georgia,serif}
     .fact span{font-size:1.1rem}
 
     /* Pricing */
     .pricing-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:860px}
     .price-card{position:relative;padding:28px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}
-    .price-badge{position:absolute;top:16px;left:16px;padding:.3rem .6rem;border-radius:999px;background:rgba(224,179,108,.15);color:var(--gold);font-size:.76rem;font-weight:700}
     .price-card h3{font-size:1.3rem;margin-bottom:8px}
-    .price{font-size:2.6rem;font-family:Georgia,serif;color:var(--gold);margin:18px 0 8px}
+    .price{font-size:2.6rem;font-family:Georgia,serif;color:var(--gold-text);margin:18px 0 8px}
     .price-details{list-style:none;padding:0;margin:18px 0;display:grid;gap:8px;color:var(--body-txt);font-size:1.1rem}
     .price-details li::before{content:"✓ ";color:var(--emerald-soft)}
     .btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 1.3rem;border-radius:999px;text-decoration:none;font-weight:600;border:0;cursor:pointer;font-family:inherit}
@@ -171,7 +184,7 @@
     .testimonials{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
     .testimonial{padding:24px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}
     .testimonial blockquote{margin:0;font-size:1.1rem;color:var(--body-txt)}
-    .testimonial footer{margin-top:16px;color:var(--gold);font-weight:600;font-size:.92rem}
+    .testimonial footer{margin-top:16px;color:var(--gold-text);font-weight:600;font-size:.92rem}
 
     /* Contact */
     #contact{
@@ -180,6 +193,7 @@
       --navy-mid:#22385C;
       --navy-soft:#2A4468;
       --gold:#E0B36C;
+      --gold-text:#E0B36C;
       --gold-soft:#C9975A;
       --emerald:#5FA085;
       --emerald-soft:#7FB89D;
@@ -196,11 +210,11 @@
     .form{background:var(--cream);padding:26px;border-radius:18px}
     .field{margin-bottom:14px}
     .field label{display:block;color:var(--navy-deep);font-weight:600;font-size:.9rem;margin-bottom:5px}
-    .field input,.field textarea{width:100%;border:1px solid rgba(43,36,32,.15);background:#fff;border-radius:10px;padding:.85rem 1rem;color:var(--navy-deep);font-family:inherit}
+    .field input,.field textarea{width:100%;border:1px solid rgba(43,36,32,.15);background:#fff;border-radius:10px;padding:.85rem 1rem;color:var(--navy-deep);font-family:inherit;font-size:1rem}
     .field textarea{min-height:100px;resize:vertical}
     .required-mark{color:#B5392C;font-weight:700;margin-right:3px}
     .required-note{margin:0 0 12px!important;color:#6f655d!important;font-size:.85rem!important}
-    .submit{width:100%;padding:1rem;background:var(--emerald);color:#0F1B2E;border:0;border-radius:10px;font-weight:700;cursor:pointer;font-family:inherit}
+    .submit{width:100%;padding:1rem;background:var(--emerald);color:#0F1B2E;border:0;border-radius:10px;font-weight:700;cursor:pointer;font-family:inherit;font-size:1.05rem}
 
     /* Hero */
     .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;text-align:right}
@@ -209,13 +223,22 @@
     .hero-photo-caption{text-align:center;margin-top:12px}
     .hero-photo-caption strong{display:block;color:var(--cream);font-family:Georgia,serif}
     .hero-photo-caption span{font-size:.9rem;color:var(--body-txt)}
-    .hero-note{margin-top:16px;font-size:.92rem;color:#8A97AE}
+    .hero-note{margin-top:12px;font-size:.92rem;color:var(--note-txt)}
+    .hero-inner{padding:70px 0 40px}
+    .hero-name{display:none}
+    .hero-lead{max-width:600px;margin-top:20px;text-wrap:balance}
+    .hero-cta{margin-top:26px;font-size:1.05rem;padding:.95rem 1.8rem}
+    .hero-quote{margin:24px 0 0}
+    .hero-quote p{color:var(--cream)}
+    .hero-quote footer{color:var(--gold-text);font-size:.9rem;font-weight:600}
+    .calc-title{font-size:1.4rem;margin-bottom:18px}
+    .calc-title span{font-family:Georgia,serif;font-size:1.9rem;color:var(--gold-text)}
 
     /* Calculator */
     .calc-form{max-width:340px;margin:24px auto 0;display:grid;gap:12px;text-align:right}
     .calc-form label{display:block;font-size:.85rem;font-weight:600;color:var(--body-txt);margin-bottom:5px}
-    .calc-form input{width:100%;padding:.9rem;border:1px solid var(--navy-soft);border-radius:10px;font-family:inherit;background:var(--navy-deep);color:var(--cream);text-align:center}
-    .calc-form button{padding:.9rem;border:0;border-radius:10px;background:var(--gold);color:var(--on-gold);font-weight:700;cursor:pointer;width:100%;font-family:inherit}
+    .calc-form input{width:100%;padding:.9rem;border:1px solid var(--navy-soft);border-radius:10px;font-family:inherit;background:var(--navy-deep);color:var(--cream);text-align:center;font-size:1rem}
+    .calc-form button{padding:.9rem;border:0;border-radius:10px;background:var(--gold);color:var(--on-gold);font-weight:700;cursor:pointer;width:100%;font-family:inherit;font-size:1.05rem}
     .calc-date-row{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px}
     .calc-date-row input::-webkit-outer-spin-button,
     .calc-date-row input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
@@ -226,8 +249,15 @@
       .split,.about-grid,.contact-wrap{grid-template-columns:1fr}
       .pricing-grid,.testimonials{grid-template-columns:1fr}
       .intro-call{flex-direction:column;align-items:flex-start}
-      .hero-grid{grid-template-columns:1fr;text-align:center}
-      .hero-photo-shell{order:-1;max-width:220px}
+      .hero-grid{grid-template-columns:1fr;text-align:center;gap:16px}
+      .hero-inner{padding:22px 0 30px}
+      .hero-photo-shell{order:-1;max-width:130px}
+      .hero-photo{display:block;object-position:50% 30%}
+      .hero-photo-caption{display:none}
+      .hero-name{display:inline}
+      .hero-lead{margin:12px auto 0}
+      .hero-cta{width:100%;max-width:420px;margin-top:20px}
+      .hero-quote{margin-top:18px}
       .section-head{text-align:center;margin-inline:auto}
       .quote-panel{text-align:center}
       .about-copy{text-align:center}
@@ -245,16 +275,16 @@
     <div class="wrap nav-inner">
       <a href="#hero" class="brand">יורם וידל</a>
       <div class="nav-controls">
-        <button class="theme-toggle" type="button" aria-label="עבור למצב בהיר">☀️</button>
+        <button class="theme-toggle" type="button" aria-label="מעבר למצב בהיר">☀️</button>
         <button class="menu-btn" type="button" aria-label="פתיחת תפריט" aria-expanded="false">☰</button>
       </div>
       <ul class="nav-links">
         <li><a href="#for-whom">למי זה מתאים</a></li>
         <li><a href="#process">איך זה עובד</a></li>
         <li><a href="#about">עליי</a></li>
-        <li><a href="#pricing">מחירים</a></li>
         <li><a href="#testimonials">המלצות</a></li>
-        <li><a href="#contact">צור קשר</a></li>
+        <li><a href="#pricing">מחירים</a></li>
+        <li><a href="#contact">יצירת קשר</a></li>
       </ul>
       <span class="nav-cta-spacer" aria-hidden="true">בדיקת התאמה</span>
     </div>
@@ -276,12 +306,17 @@
     <svg class="grid-motif" width="520" height="520" viewBox="0 0 520 520" style="left:-160px;top:-120px">
       <use href="#spiral-path"/>
     </svg>
-    <div class="wrap hero-grid" style="padding:70px 0 40px">
+    <div class="wrap hero-grid hero-inner">
       <div>
-        <p class="eyebrow gold" style="margin-bottom:0">ייעוץ נומרולוגי אישי וזוגי</p>
-        <h1 style="font-size:clamp(2rem,5vw,3.2rem);margin-top:10px">לראות את התמונה הרחבה<br><span style="color:var(--gold)">דרך המספרים שלך</span></h1>
-        <p style="max-width:600px;margin:20px 0 0;font-size:1.1rem">מפגש אישי, רגיש ומעשי להבנת דפוסים, חוזקות, מערכות יחסים וצמתי חיים. בלי שיפוטיות ובלי הבטחות גדולות, רק שיחה כנה שמאפשרת לראות דברים אחרת.</p>
-        <p class="hero-note">פגישה ברמת גן או בזום · כשעה עד שעה וחצי</p>
+        <p class="eyebrow gold" style="margin-bottom:0"><span class="hero-name">יורם וידל · </span>ייעוץ נומרולוגי אישי וזוגי</p>
+        <h1 style="font-size:clamp(2rem,5vw,3.2rem);margin-top:10px">לראות את התמונה הרחבה<br><span style="color:var(--gold-text)">דרך המספרים שלך</span></h1>
+        <p class="hero-lead">שיחה אישית שעוזרת להבין דפוסים, חוזקות וקשרים, במיוחד כשעומדים מול החלטה או שינוי.</p>
+        <a class="btn btn-primary hero-cta" href="https://wa.me/972523024422?text=%D7%94%D7%99%20%D7%99%D7%95%D7%A8%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%99%D7%A7%D7%AA%20%D7%94%D7%AA%D7%90%D7%9E%D7%94%20%D7%A7%D7%A6%D7%A8%D7%94%20%D7%9C%D7%9C%D7%90%20%D7%94%D7%AA%D7%97%D7%99%D7%99%D7%91%D7%95%D7%AA" target="_blank" rel="noopener">לתיאום שיחת היכרות ללא עלות</a>
+        <p class="hero-note">10–15 דקות, בלי התחייבות. הפגישות ברמת גן או בזום</p>
+        <blockquote class="hero-quote">
+          <p>"יצאתי מהפגישה עם הרבה חומר למחשבה ותחושה טובה"</p>
+          <footer>נעמי נגר</footer>
+        </blockquote>
       </div>
       <div class="hero-photo-shell">
         <img src="assets/yoram-vidal-profile.jpg" alt="דיוקן של יורם וידל" class="hero-photo">
@@ -300,7 +335,7 @@
     </svg>
     <div class="wrap" style="text-align:center">
       <h2 style="font-size:clamp(1.6rem,3.5vw,2.2rem)">מה המספר שלך?</h2>
-      <p style="margin-top:10px">גלה את מספר הגורל שלך, חישוב מבוסס תאריך הלידה שלך</p>
+      <p style="margin-top:10px">מספר הגורל מחושב מתאריך הלידה המלא שלך</p>
       <form id="calc-form" class="calc-form">
         <div>
           <label>תאריך לידה (שנה / חודש / יום)</label>
@@ -310,9 +345,10 @@
             <input type="number" id="calc-day" min="1" max="31" placeholder="יום" required inputmode="numeric">
           </div>
         </div>
-        <button type="submit">גלה את המספר שלי</button>
+        <button type="submit">לגלות את המספר שלי</button>
       </form>
       <div id="calc-result" style="display:none;margin-top:34px">
+        <h3 class="calc-title">מספר הגורל שלך הוא <span id="calc-number"></span></h3>
         <svg id="grid-svg" width="190" height="190" viewBox="0 0 220 220" style="margin:0 auto;display:block" class="pulse">
           <g stroke="#3A4E70" stroke-width="1" fill="none">
             <line x1="0" y1="73" x2="220" y2="73"/><line x1="0" y1="147" x2="220" y2="147"/>
@@ -449,7 +485,27 @@
     </div>
   </section>
 
-  <section id="pricing" class="content" style="background:var(--navy-soft)">
+  <section id="testimonials" class="content" style="background:var(--navy-soft)">
+    <div class="section-stars"></div>
+    <svg class="grid-motif" width="340" height="340" viewBox="0 0 520 520" style="right:-100px;top:-90px;transform:scaleX(-1) rotate(150deg)">
+      <use href="#spiral-path"/>
+    </svg>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow gold">מילים מאנשים שפגשו אותי</span>
+        <h2>הקשבה מתחילה במקום בטוח</h2>
+      </div>
+      <div class="testimonials">
+        <article class="testimonial reveal"><blockquote>"יורם אדם מיוחד בעל שילוב נדיר של יצירתיות, רגישות ועומק. הוא יודע להקשיב באמת, לשאול את השאלות הנכונות ולהעניק תובנות מתוך מקום כן ואכפתי."</blockquote><footer>רוית גורני</footer></article>
+        <article class="testimonial reveal"><blockquote>"החוויה הייתה מדויקת ומלאה בתובנות משמעותיות. יורם הפגין רגישות רבה ונטולת שיפוטיות, וסקרנות אמיתית להכיר אותי דרך המספרים."</blockquote><footer>גלית סלומון, יועצת חינוכית</footer></article>
+        <article class="testimonial reveal"><blockquote>"יורם יודע להתחבר לאנשים, להסביר דברים בצורה ברורה ומדויקת, ונותן תחושה שיש מי שמקשיב ומכוון באמת."</blockquote><footer>עמית אריכא</footer></article>
+        <article class="testimonial reveal"><blockquote>"בענווה, בפשטות ובעדינות יורם הראה לי דברים נכונים כל כך על הזוגיות שלי, ואפשר לי לראות נקודות מבט חדשות."</blockquote><footer>נעמי שחטר</footer></article>
+        <article class="testimonial reveal"><blockquote>"הגעתי בלי לדעת למה לצפות, והוא היה מדויק ברמות. יצאתי מהפגישה עם הרבה חומר למחשבה ותחושה טובה. ממליצה מכל הלב לכל מי שמתלבט."</blockquote><footer>נעמי נגר</footer></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="content" style="background:var(--navy-mid)">
     <div class="section-stars"></div>
     <svg class="grid-motif" width="360" height="360" viewBox="0 0 520 520" style="left:-110px;top:-100px;transform:rotate(-70deg)">
       <use href="#spiral-path"/>
@@ -462,7 +518,6 @@
       </div>
       <div class="pricing-grid">
         <article class="price-card reveal">
-          <span class="price-badge">מחיר השקה</span>
           <h3>ייעוץ אישי</h3>
           <p>מפגש ממוקד במפה האישית, בדפוסים, בחוזקות ובשאלות שמעסיקות אותך כעת.</p>
           <div class="price">350 ₪</div>
@@ -475,7 +530,6 @@
           <a class="btn btn-primary" href="https://wa.me/972523024422?text=%D7%94%D7%99%20%D7%99%D7%95%D7%A8%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%95%D7%A7%20%D7%94%D7%AA%D7%90%D7%9E%D7%94%20%D7%9C%D7%99%D7%99%D7%A2%D7%95%D7%A5%20%D7%90%D7%99%D7%A9%D7%99" target="_blank" rel="noopener">בדיקת התאמה לייעוץ אישי</a>
         </article>
         <article class="price-card reveal">
-          <span class="price-badge">מחיר השקה</span>
           <h3>ייעוץ זוגי</h3>
           <p>מפגש להבנת הדינמיקה הזוגית, נקודות החיבור, הפערים ודרכי התקשורת ביניכם.</p>
           <div class="price">450 ₪</div>
@@ -494,26 +548,6 @@
           <p>אפשר להתחיל בבדיקת התאמה קצרה של 10–15 דקות, ללא עלות וללא התחייבות. נבין מה מעסיק אתכם ואסביר איך נראה המפגש.</p>
         </div>
         <a class="btn btn-primary" href="https://wa.me/972523024422?text=%D7%94%D7%99%20%D7%99%D7%95%D7%A8%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%99%D7%A7%D7%AA%20%D7%94%D7%AA%D7%90%D7%9E%D7%94%20%D7%A7%D7%A6%D7%A8%D7%94%20%D7%9C%D7%9C%D7%90%20%D7%94%D7%AA%D7%97%D7%99%D7%99%D7%91%D7%95%D7%AA" target="_blank" rel="noopener">לתיאום בדיקת התאמה</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="testimonials" class="content" style="background:var(--navy-mid)">
-    <div class="section-stars"></div>
-    <svg class="grid-motif" width="340" height="340" viewBox="0 0 520 520" style="right:-100px;top:-90px;transform:scaleX(-1) rotate(150deg)">
-      <use href="#spiral-path"/>
-    </svg>
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow gold">מילים מאנשים שפגשו אותי</span>
-        <h2>הקשבה מתחילה במקום בטוח</h2>
-      </div>
-      <div class="testimonials">
-        <article class="testimonial reveal"><blockquote>"יורם אדם מיוחד בעל שילוב נדיר של יצירתיות, רגישות ועומק. הוא יודע להקשיב באמת, לשאול את השאלות הנכונות ולהעניק תובנות מתוך מקום כן ואכפתי."</blockquote><footer>רוית גורני</footer></article>
-        <article class="testimonial reveal"><blockquote>"החוויה הייתה מדויקת ומלאה בתובנות משמעותיות. יורם הפגין רגישות רבה ונטולת שיפוטיות, וסקרנות אמיתית להכיר אותי דרך המספרים."</blockquote><footer>גלית סלומון, יועצת חינוכית</footer></article>
-        <article class="testimonial reveal"><blockquote>"יורם יודע להתחבר לאנשים, להסביר דברים בצורה ברורה ומדויקת, ונותן תחושה שיש מי שמקשיב ומכוון באמת."</blockquote><footer>עמית אריכא</footer></article>
-        <article class="testimonial reveal"><blockquote>"בענווה, בפשטות ובעדינות יורם הראה לי דברים נכונים כל כך על הזוגיות שלי, ואפשר לי לראות נקודות מבט חדשות."</blockquote><footer>נעמי שחטר</footer></article>
-        <article class="testimonial reveal"><blockquote>"הגעתי בלי לדעת למה לצפות, והוא היה מדויק ברמות. יצאתי מהפגישה עם הרבה חומר למחשבה ותחושה טובה. ממליצה מכל הלב לכל מי שמתלבט."</blockquote><footer>נעמי נגר</footer></article>
       </div>
     </div>
   </section>
@@ -537,11 +571,11 @@
       </div>
       <form class="form" action="https://formspree.io/f/xldleprd" method="POST">
         <input type="hidden" name="_subject" value="פנייה חדשה מדף הייעוץ הנומרולוגי">
-        <p class="required-note"><span class="required-mark" aria-hidden="true">*</span> כל השדות הם שדות חובה</p>
+        <p class="required-note"><span class="required-mark" aria-hidden="true">*</span> מספיק למלא שם וטלפון</p>
         <div class="field"><label for="name">שם מלא <span class="required-mark" aria-hidden="true">*</span></label><input id="name" name="name" autocomplete="name" required></div>
         <div class="field"><label for="phone">טלפון <span class="required-mark" aria-hidden="true">*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
-        <div class="field"><label for="email">דוא"ל <span class="required-mark" aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" required></div>
-        <div class="field"><label for="message">במה תרצה להתמקד? <span class="required-mark" aria-hidden="true">*</span></label><textarea id="message" name="message" placeholder="אפשר לכתוב בקצרה מה מעסיק אותך כרגע" required></textarea></div>
+        <div class="field"><label for="email">דוא"ל (לא חובה)</label><input id="email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="message">במה חשוב לך להתמקד? (לא חובה)</label><textarea id="message" name="message" placeholder="אפשר לכתוב בקצרה מה מעסיק אותך כרגע"></textarea></div>
         <button class="submit" type="submit">שליחת פרטים</button>
       </form>
     </div>
@@ -582,6 +616,20 @@
       9: "בעל/ת חזון ויכולת לקחת אחריות. רצון לתרום מעבר לעצמך. קיימת נדיבות ורגישות לסביבה אבל לפעמים יש נטייה לקחת יותר מדי על עצמך."
     };
 
+    // Reject dates that don't exist (31 Feb) or are in the future
+    const calcInputs = ['calc-year', 'calc-month', 'calc-day'].map(id => document.getElementById(id));
+    function checkCalcDate() {
+      const [y, m, d] = calcInputs.map(i => Number(i.value));
+      let msg = '';
+      if (y && m && d) {
+        const real = new Date(y, m - 1, d);
+        if (real.getMonth() !== m - 1 || real.getDate() !== d) msg = 'התאריך הזה לא קיים, כדאי לבדוק את היום והחודש';
+        else if (real > new Date()) msg = 'התאריך הזה עוד לא הגיע, כדאי לבדוק את השנה';
+      }
+      calcInputs[2].setCustomValidity(msg);
+    }
+    calcInputs.forEach(i => i.addEventListener('input', checkCalcDate));
+
     document.getElementById('calc-form').addEventListener('submit', (e) => {
       e.preventDefault();
       const day = document.getElementById('calc-day').value;
@@ -606,10 +654,12 @@
       text.textContent = number;
       text.style.display = 'block';
 
+      document.getElementById('calc-number').textContent = number;
       textEl.textContent = LIFE_PATH_TEXTS[number];
       const waText = encodeURIComponent(`היי יורם, גיליתי שהמספר שלי הוא ${number} ואני רוצה להבין את זה לעומק`);
       ctaEl.href = `https://wa.me/972523024422?text=${waText}`;
       resultBox.style.display = 'block';
+      settleStars();
       resultBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
     });
 
@@ -617,11 +667,53 @@
     const STAR_COLORS = ['gold', 'yellow', 'blue'];
     const PX_PER_STAR = 140; // density: one star per ~140px of section height
 
+    // Stars may only sit in empty space: never on text, photos, buttons or fields.
+    const STAR_AVOID = 'h1,h2,h3,p,a,button,label,input,textarea,li,img,blockquote,footer,.eyebrow,.accordion-item,.fact,.price,.quote-panel,.step-index,.form,.hero-photo-caption,.testimonial,.price-card,.intro-call,#grid-svg';
+
+    function contentRects(section) {
+      return [...section.querySelectorAll(STAR_AVOID)].map(el => el.getBoundingClientRect()).filter(b => b.width);
+    }
+
+    // Top padding is larger because .reveal content still has 16px to rise.
+    function hitsContent(x, y, size, rects) {
+      return rects.some(b => x < b.right + 8 && x + size * .75 > b.left - 8 && y < b.bottom + 8 && y + size > b.top - 24);
+    }
+
+    function placeStar(span) {
+      const section = span.closest('section');
+      const box = section.getBoundingClientRect();
+      const rects = contentRects(section);
+      const maxRem = box.width < 900 ? 1.2 : 2;
+      for (let i = 0; i < 60; i++) {
+        const size = (Math.random() * maxRem + .8) * 16;
+        const x = 6 + Math.random() * (box.width - size - 12);
+        const y = 6 + Math.random() * (box.height - size - 12);
+        if (hitsContent(box.left + x, box.top + y, size, rects)) continue;
+        span.style.fontSize = size.toFixed(1) + 'px';
+        span.style.left = (x / box.width * 100).toFixed(2) + '%';
+        span.style.top = (y / box.height * 100).toFixed(2) + '%';
+        span.style.visibility = 'visible';
+        return;
+      }
+      span.style.visibility = 'hidden';
+    }
+
+    // Re-place stars that ended up on content after the layout changed.
+    function settleStars() {
+      document.querySelectorAll('.section-stars').forEach(container => {
+        const box = container.getBoundingClientRect();
+        const rects = contentRects(container.parentElement);
+        container.querySelectorAll('.float-num').forEach(span => {
+          const x = box.left + box.width * parseFloat(span.style.left) / 100;
+          const y = box.top + box.height * parseFloat(span.style.top) / 100;
+          if (span.style.visibility === 'hidden' || hitsContent(x, y, parseFloat(span.style.fontSize), rects)) placeStar(span);
+        });
+      });
+    }
+
     function randomizeStar(span, animated) {
       span.textContent = Math.floor(Math.random() * 9) + 1;
-      span.style.top = (Math.random() * 88 + 4).toFixed(1) + '%';
-      span.style.left = (Math.random() * 88 + 4).toFixed(1) + '%';
-      span.style.fontSize = (Math.random() * 2 + 0.8).toFixed(2) + 'rem';
+      placeStar(span);
       if (animated) {
         span.className = 'float-num ' + STAR_COLORS[Math.floor(Math.random() * STAR_COLORS.length)];
         span.style.setProperty('--dim', (Math.random() * 0.15 + 0.15).toFixed(2));
@@ -642,6 +734,7 @@
         const count = Math.max(2, Math.round(section.offsetHeight / PX_PER_STAR));
         for (let i = 0; i < count; i++) {
           const span = document.createElement('span');
+          container.appendChild(span);
           randomizeStar(span, animated);
           if (animated) {
             span.style.animationDuration = (Math.random() * 9 + 5).toFixed(1) + 's';
@@ -651,10 +744,15 @@
             // and reappear elsewhere instead of just pulsing in place forever.
             span.addEventListener('animationiteration', () => randomizeStar(span, true));
           }
-          container.appendChild(span);
         }
       });
     })();
+
+    let settleTimer;
+    function settleSoon() { clearTimeout(settleTimer); settleTimer = setTimeout(settleStars, 350); }
+    window.addEventListener('resize', settleSoon);
+    window.addEventListener('load', settleSoon);
+    if (document.fonts) document.fonts.ready.then(settleSoon);
 
     // Called when the visitor flips the theme toggle (Task 2, already implemented) -
     // updates stars already in the DOM in place, without recreating them.
@@ -686,7 +784,7 @@
     const themeToggleBtn = document.querySelector('.theme-toggle');
 
     function updateToggleButton(theme) {
-      themeToggleBtn.setAttribute('aria-label', theme === 'light' ? 'עבור למצב כהה' : 'עבור למצב בהיר');
+      themeToggleBtn.setAttribute('aria-label', theme === 'light' ? 'מעבר למצב כהה' : 'מעבר למצב בהיר');
       themeToggleBtn.textContent = theme === 'light' ? '🌙' : '☀️';
     }
 
@@ -723,6 +821,7 @@
         const item = trigger.closest('.accordion-item');
         const open = item.classList.toggle('open');
         trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+        settleSoon();
       });
     });
 
